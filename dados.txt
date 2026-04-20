@@ -1,12 +1,10 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro nome: Éder
+-Profissão: Analista de Qualidade de Software
+-Cidade: Jundiaí - SP
+-O que faz nas horas vaga: Estudo automação de testes e pratico Git
+-Feedback sobre o curso Qualidade de Software: O curso tem contribuído para o desenvolvimento de habilidades práticas em testes manuais e automatizados, com boa abordagem de ferramentas do mercado.
+-Feedback sobre a plataforma de estudo da EBAC: A plataforma é intuitiva e facilita o acompanhamento das aulas e exercícios.
 
 Obrigado!!!
-
-
